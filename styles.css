@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.age-checker {
+    background-color: #fff0f5;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+input[type="number"]{
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #f2b8c6;
+    border-radius: 4px;
+}
+
+button {
+    padding: 8px 16px;
+    font-size: 16px;
+    background-color: #f2a7c2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #e58fb0;
+}
+
+#result {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.adult{
+    background-color: #fde2ea;
+    color: #8a2c4a;
+}
+
+.minor{
+    background-color: #fff3f7;
+    color: #a64d6d;
+}
+
+.invalid{
+    background-color: #fce4ec;
+    color: #7a1f3d;
+}
